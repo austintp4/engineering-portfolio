@@ -4,6 +4,10 @@
 
 We built a two-wheel robot that steers toward a speaker playing music. Two microphones give the robot a simple steering cue. When one side hears a stronger signal, the robot turns toward it. Once the levels match closely, it drives forward.
 
+<img src="images/robot.jpg" alt="Two-wheel robot with a red MSP432 LaunchPad wired to a green stereo microphone board" width="440">
+
+*Our assembled robot with the stereo microphone board mounted across the front of the chassis.*
+
 ## Objective and outcome
 
 The goal was to follow a moving sound source while staying parked in background noise. Our team observed the robot tracking the speaker and adjusting its heading in real time. We did not record tracking accuracy, range or response latency.
