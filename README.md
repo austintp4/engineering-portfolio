@@ -6,10 +6,11 @@ I’m interested in digital hardware design, verification and computer architect
 
 ## Completed coursework
 
-These summaries describe prior work. Source files and lab outputs are not included.
+The robot project includes bench measurements and a runnable steering model. The other entries are project summaries.
 
 | Project | Tools and topics |
 |---|---|
+| [Autonomous sound-tracking robot](autonomous-sound-tracking-robot/README.md) | MSP432 · DSP · Motor control |
 | [RISC-V Walsh–Hadamard transform](riscv-walsh-hadamard/README.md) | RISC-V assembly · RARS |
 | [Digital dice controller](digital-dice-fsm/README.md) | Digital logic · FSM |
 | [MSP432 Pong](msp432-pong/README.md) | Embedded C · ADC · LCD |
