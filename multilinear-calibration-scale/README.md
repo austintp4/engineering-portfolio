@@ -13,7 +13,7 @@ These results cover the two counts shown above. In separate weight checks, the t
 
 ## My contribution
 
-I built the prototype on a breadboard and used a multimeter to verify continuity and voltage levels. Once the circuit worked as expected, I soldered the components onto the PCB with Ihamyr’s help. I calibrated the INA125 and summing amplifier gains and debugged the system from the power rails through the MATLAB display. Nathaniel wrote the original app. I helped fix the acquisition and conversion issues so we could use live measurements during the demonstration.
+I designed the scale circuit, built the prototype on a breadboard and used a multimeter to verify continuity and voltage levels. Once the circuit worked as expected, I soldered the components onto the PCB with Ihamyr’s help. I calibrated the INA125 and summing amplifier gains and debugged the system from the power rails through the MATLAB display. Nathaniel wrote the original app. I helped fix the acquisition and conversion issues so we could use live measurements during the demonstration.
 
 ## 1 · Build and test the analog front end
 
@@ -75,7 +75,7 @@ We used the Analog Devices libm2k MATLAB bindings with both files in the same fo
 
 ## Team contributions
 
-- **Austin Phuong** — Built and verified the breadboard prototype, soldered the PCB with Ihamyr, calibrated the amplifiers and helped debug the MATLAB app.
+- **Austin Phuong** — Designed the scale circuit, built and verified the breadboard prototype, soldered the PCB with Ihamyr, calibrated the amplifiers and helped debug the MATLAB app.
 - **Nathaniel Garay** — Original MATLAB App Designer code.
 - **Landen Fernando** — Led technical documentation and assisted with component selection.
 - **Ihamyr Garcia** — Helped Austin solder the PCB, mapped the circuit, helped troubleshoot the GUI and prepared the schematic.
