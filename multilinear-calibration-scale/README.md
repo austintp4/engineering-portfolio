@@ -13,7 +13,7 @@ These results cover the two counts shown above. In separate weight checks, the t
 
 ## My contribution
 
-I’m Austin Phuong. With my teammates’ help, I built the complete circuit on a breadboard, transferred it to the prototype board and soldered the connections. I calibrated the INA125 and summing amplifier gains and debugged the system from the power rails through the MATLAB display. Nathaniel wrote the original app. I helped fix the acquisition and conversion issues so we could use live measurements during the demonstration.
+I chose the component values and built the entire scale prototype with support from my teammates. I assembled and tested the full circuit on a breadboard, then transferred it to the PCB and soldered the connections. I calibrated the INA125 and summing amplifier gains and debugged the system from the power rails through the MATLAB display. Nathaniel wrote the original app. I helped fix the acquisition and conversion issues so we could use live measurements during the demonstration.
 
 ## 1 · Build and test the analog front end
 
@@ -75,7 +75,7 @@ We used the Analog Devices libm2k MATLAB bindings with both files in the same fo
 
 ## Team contributions
 
-- **Austin Phuong** — Breadboard and PCB assembly, amplifier calibration, system debugging and MATLAB fixes.
+- **Austin Phuong** — Selected component values, built the entire prototype from breadboard to soldered PCB, calibrated the amplifiers, debugged the system and helped fix the MATLAB app.
 - **Nathaniel Garay** — Original MATLAB App Designer code.
 - **Landen Fernando** — Led technical documentation and assisted with component selection.
 - **Ihamyr Garcia** — Helped map and assemble the circuit, troubleshoot the GUI and prepare the schematic.
