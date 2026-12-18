@@ -6,13 +6,13 @@ I’m interested in digital hardware design, verification and computer architect
 
 ## Completed coursework
 
-The robot project includes bench measurements and a runnable steering model. The other entries are project summaries.
+The robot project includes bench measurements and a runnable steering model. The FPGA dice game includes Quartus schematics and a lab-by-lab design walkthrough.
 
 | Project | Tools and topics |
 |---|---|
 | [Autonomous sound-tracking robot](autonomous-sound-tracking-robot/README.md) | MSP432 · DSP · Motor control |
 | [RISC-V Walsh–Hadamard transform](riscv-walsh-hadamard/README.md) | RISC-V assembly · RARS |
-| [Digital dice controller](digital-dice-fsm/README.md) | Digital logic · FSM |
+| [FPGA Dice Game](digital-dice-fsm/README.md) | Quartus · ModelSim · One-hot FSM |
 | [MSP432 Pong](msp432-pong/README.md) | Embedded C · ADC · LCD |
 | [GPS fitness tracker](matlab-fitness-tracker/README.md) | MATLAB · App Designer |
 
