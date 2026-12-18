@@ -10,6 +10,7 @@ The robot project includes bench measurements and a runnable steering model. The
 
 | Project | Tools and topics |
 |---|---|
+| [Multilinear Calibration Scale](multilinear-calibration-scale/README.md) | Analog circuits · MATLAB · Load-cell calibration |
 | [Autonomous sound-tracking robot](autonomous-sound-tracking-robot/README.md) | MSP432 · DSP · Motor control |
 | [RISC-V Walsh–Hadamard transform](riscv-walsh-hadamard/README.md) | RISC-V assembly · RARS |
 | [FPGA Dice Game](digital-dice-fsm/README.md) | Quartus · ModelSim · One-hot FSM |
