@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="292" viewBox="0 0 1000 292" role="img" aria-labelledby="title description">
+<title id="title">Modeled memory access time by cost component</title>
+<desc id="description">For 1,024 inputs, both implementations spend 30,720 units on array access. Recursion adds 12,276 stack units and saves 22,896 in miss penalties. The total falls from 99,840 to 89,220 units.</desc>
+<rect width="1000" height="292" rx="14" fill="#F4F7FA"/>
+<g font-family="Arial,Helvetica,sans-serif" fill="#102F49">
+<text x="30.00" y="39" fill="#102F49" font-size="27" font-weight="700" text-anchor="start">Where the memory time goes</text>
+<text x="966.00" y="38" fill="#475F72" font-size="17" font-weight="400" text-anchor="end">1,024 words  /  16 words per line  /  2 ways</text>
+<rect x="31" y="65" width="17" height="17" rx="3" fill="#163752"/>
+<text x="57.00" y="80" fill="#102F49" font-size="18" font-weight="400" text-anchor="start">Array accesses</text>
+<rect x="252" y="65" width="17" height="17" rx="3" fill="#F2B34D"/>
+<text x="278.00" y="80" fill="#102F49" font-size="18" font-weight="400" text-anchor="start">Stack accesses</text>
+<rect x="482" y="65" width="17" height="17" rx="3" fill="#08766F"/>
+<text x="508.00" y="80" fill="#102F49" font-size="18" font-weight="400" text-anchor="start">Miss penalties</text>
+<text x="967.00" y="80" fill="#475F72" font-size="17" font-weight="400" text-anchor="end">Model units</text>
+<text x="30.00" y="137" fill="#102F49" font-size="21" font-weight="700" text-anchor="start">Iterative</text>
+<rect x="156.00" y="104" width="215.38" height="52" fill="#163752"/>
+<text x="263.69" y="137" fill="#FFFFFF" font-size="19" font-weight="700" text-anchor="middle">30,720</text>
+<rect x="371.38" y="104" width="484.62" height="52" fill="#08766F"/>
+<text x="613.69" y="137" fill="#FFFFFF" font-size="19" font-weight="700" text-anchor="middle">69,120</text>
+<text x="967.00" y="137" fill="#102F49" font-size="22" font-weight="700" text-anchor="end">99,840</text>
+<text x="30.00" y="207" fill="#102F49" font-size="21" font-weight="700" text-anchor="start">Recursive</text>
+<rect x="156.00" y="174" width="215.38" height="52" fill="#163752"/>
+<text x="263.69" y="207" fill="#FFFFFF" font-size="19" font-weight="700" text-anchor="middle">30,720</text>
+<rect x="371.38" y="174" width="86.07" height="52" fill="#F2B34D"/>
+<text x="414.42" y="207" fill="#102F49" font-size="19" font-weight="700" text-anchor="middle">12,276</text>
+<rect x="457.45" y="174" width="324.09" height="52" fill="#08766F"/>
+<text x="619.50" y="207" fill="#FFFFFF" font-size="19" font-weight="700" text-anchor="middle">46,224</text>
+<text x="967.00" y="207" fill="#102F49" font-size="22" font-weight="700" text-anchor="end">89,220</text>
+<path d="M30 244 H968" stroke="#CAD6E0"/>
+<text x="30.00" y="272" fill="#365169" font-size="19" font-weight="400" text-anchor="start">Recursion adds 12,276 units of stack work and saves 22,896 in miss penalties.</text>
+</g></svg>
