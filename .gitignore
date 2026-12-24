@@ -2,6 +2,7 @@
 .env.*
 *.pem
 AllRuns.mat
+AllWorkouts.mat
 __pycache__/
 .venv/
 .Xil/

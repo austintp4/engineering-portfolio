@@ -15,7 +15,7 @@ The robot project includes bench measurements and a runnable steering model. The
 | [RISC-V Walsh–Hadamard transform](riscv-walsh-hadamard/README.md) | RISC-V assembly · RARS · Python · Cache simulation |
 | [FPGA Dice Game](digital-dice-fsm/README.md) | Quartus · ModelSim · One-hot FSM |
 | [MSP432 Pong](msp432-pong/README.md) | Embedded C · ADC · LCD |
-| [GPS fitness tracker](matlab-fitness-tracker/README.md) | MATLAB · App Designer |
+| [GPS fitness tracker](matlab-fitness-tracker/README.md) | MATLAB App Designer · GPS · Live data visualization |
 
 ## Planned builds
 
